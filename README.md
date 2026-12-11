@@ -1,4 +1,5 @@
 # SkillMatch AI — Intelligent Resume & Job Matching Platform
+https://aistudio.google.com/apps/d5384cbb-fc2d-43b5-ac2e-e3f581b60fe5?_gl=1*14zt7xv*_up*MQ..*_gs*MQ..&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKRc8l0q6IbmQP4N-aypz-5Y4p75gZhRmIrAVd3llu9QDyepv-6YrIRoCtygQAvD_BwE&showPreview=true&showAssistant=true
 
 SkillMatch AI is a full-stack resume intelligence and skill-gap analysis platform designed for students, job seekers, and AI & Data Science portfolios. It extracts text from uploaded PDF resumes, identifies technical and soft skills, calculates a deterministic compatibility score against a target job description, visualizes category alignment, and generates personalized learning roadmaps for missing skills.
 
